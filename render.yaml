@@ -1,0 +1,5 @@
+services:
+  - type: worker
+    name: service-alertes-bot
+    runtime: docker
+    plan: free
